@@ -21,7 +21,7 @@ A standalone **LocalExile** mod that restricts explicit affixes on high item lev
 | `/hta` | Show current settings |
 | `/hta_toggle` | Toggle mod ON/OFF |
 | `/hta_ilvl 80` | Set minimum item level (`1–100`) |
-| `/hta_tiers 1 3` | Set allowed tier range (`1–15`, e.g. `/hta_tiers 1` for T1 only, /hta_tiers 1 3 for T1-T3 or /hta_tiers 2 4 for T2 T3 and T4) |
+| `/hta_tiers 1 3` | Set allowed tier range (`1–15`, e.g. `/hta_tiers 1` for T1 only, `/hta_tiers 1 3` for T1-T3 or `/hta_tiers 2 4` for T2 T3 and T4) |
 | `/hta_drops` | Toggle drops & league mechanics |
 | `/hta_craft` | Toggle currency & bench crafting |
 | `/hta_gamble` | Toggle Faustus gambling |
