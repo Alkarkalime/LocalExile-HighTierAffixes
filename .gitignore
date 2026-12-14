@@ -1,0 +1,12 @@
+﻿bin/
+obj/
+*.dll
+*.pdb
+*.zip
+user-settings.json
+*.local.json
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
