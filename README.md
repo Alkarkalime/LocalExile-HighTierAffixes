@@ -9,19 +9,19 @@ A standalone **LocalExile** mod that restricts explicit affixes on high item lev
 
 ## Installation
 1. Place `mod.json`, `settings.json`, and `HighTierAffixesMod.cs` into:
-   ```text
+   ```
    <LocalExile>\Mods\Binaries\hightieraffixes\
    ```
 2. Enable **High Tier Affixes** in **Waypoint** and launch the game.
 
 ## Chat Commands
 
-| Command | Action | Example |
-| :--- | :--- | :--- |
-| `/hta` | Show current settings | `/hta` |
-| `/hta_toggle` | Toggle mod ON/OFF | `/hta_toggle` |
-| `/hta_ilvl <1-100>` | Set minimum item level | `/hta_ilvl 80` |
-| `/hta_tiers <min> [max]` | Set allowed tier range (`1–15`) | `/hta_tiers 1 3` |
-| `/hta_drops` | Toggle drops & league mechanics | `/hta_drops` |
-| `/hta_craft` | Toggle currency & bench crafting | `/hta_craft` |
-| `/hta_gamble` | Toggle Faustus gambling | `/hta_gamble` |
+| Command | Action |
+| :--- | :--- |
+| `/hta` | Show current settings |
+| `/hta_toggle` | Toggle mod ON/OFF |
+| `/hta_ilvl 80` | Set minimum item level (`1–100`) |
+| `/hta_tiers 1 3` | Set allowed tier range (`1–15`, e.g. `/hta_tiers 1` for T1 only) |
+| `/hta_drops` | Toggle drops & league mechanics |
+| `/hta_craft` | Toggle currency & bench crafting |
+| `/hta_gamble` | Toggle Faustus gambling |
