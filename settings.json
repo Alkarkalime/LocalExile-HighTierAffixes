@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "default": true,
+      "label": "Enabled",
+      "description": "Master switch for High Tier Affixes (/hta_toggle)."
+    },
+    "minItemLevel": {
+      "type": "integer",
+      "default": 80,
+      "min": 1,
+      "max": 100,
+      "label": "Minimum Item Level",
+      "description": "Items at or above this item level will only roll affixes within the selected tier range (/hta_ilvl).",
+      "when": {
+        "enabled": true
+      }
+    },
+    "highestTier": {
+      "type": "integer",
+      "default": 1,
+      "min": 1,
+      "max": 15,
+      "label": "Highest Allowed Tier (1 = T1)",
+      "description": "The best tier allowed to roll (1 = T1, 2 = T2, etc.) (/hta_tiers).",
+      "when": {
+        "enabled": true
+      }
+    },
+    "lowestTier": {
+      "type": "integer",
+      "default": 3,
+      "min": 1,
+      "max": 15,
+      "label": "Lowest Allowed Tier (3 = T3)",
+      "description": "The worst tier allowed to roll (e.g., 1 = T1 only, 3 = T1 to T3) (/hta_tiers).",
+      "when": {
+        "enabled": true
+      }
+    },
+    "applyToDropsAndLeagues": {
+      "type": "bool",
+      "default": true,
+      "label": "Apply to Drops, Chests & League Mechanics",
+      "description": "Upgrades affixes on ground drops, chests, Genesis Tree (Wombgift), and quest rewards (/hta_drops).",
+      "when": {
+        "enabled": true
+      }
+    },
+    "applyToCrafting": {
+      "type": "bool",
+      "default": true,
+      "label": "Apply to Currency & Bench Crafting",
+      "description": "Upgrades affixes when crafting items with currency orbs or the crafting bench (/hta_craft).",
+      "when": {
+        "enabled": true
+      }
+    },
+    "applyToGamble": {
+      "type": "bool",
+      "default": true,
+      "label": "Apply to Gambling",
+      "description": "Upgrades affixes on items from gambling (/hta_gamble).",
+      "when": {
+        "enabled": true
+      }
+    }
+  }
+}

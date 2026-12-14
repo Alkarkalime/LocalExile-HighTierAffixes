@@ -1,0 +1,15 @@
+{
+  "id": "hightieraffixes",
+  "name": "High Tier Affixes",
+  "description": "Upgrades low-tier explicit affixes on high item level gear across drops, crafting, league mechanics, and Faustus gambling.",
+  "author": "Alkarkalime",
+  "version": "1.1.0",
+  "compatibleClientVersions": [
+    "0.7.3-beta",
+    "0.8.0-beta"
+  ],
+  "depends": [
+    "Game"
+  ],
+  "leagues": "all"
+}
